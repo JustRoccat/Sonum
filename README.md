@@ -2,6 +2,12 @@
 
 Sonum is a simple music server you can run on your own computer or server. It scans a music folder you choose and makes it available through a plain HTTP API. You can browse your tracks, fetch lyrics and album art, and stream audio files to any client app.
 
+## No music on your server? No problem!
+Here are some tools that will help you: *wink wink*
+
+[yt-dlp](https://github.com/yt-dlp/yt-dlp/)
+[SoulSeek Client](https://nicotine-plus.org/)
+
 ## Why use it
 
 - It runs locally, so your music stays on your own hardware.
