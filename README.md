@@ -5,8 +5,8 @@ Sonum is a simple music server you can run on your own computer or server. It sc
 ## No music on your server? No problem!
 Here are some tools that will help you: *wink wink*
 
-[yt-dlp](https://github.com/yt-dlp/yt-dlp/)
-[SoulSeek Client](https://nicotine-plus.org/)
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp/)
+- [SoulSeek Client](https://nicotine-plus.org/)
 
 ## Why use it
 
